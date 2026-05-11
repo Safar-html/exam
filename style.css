@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+}
+.head{
+    margin: 20px;
+    display: flex;
+}
+.ahead{
+    display: inline-block;
+    justify-content: end;
+    margin-left: 1200px;
+}
+.button1{
+    padding: 10px 20px;
+    color: rgb(4, 137, 62);
+}
+.button2{
+    padding: 10px 20px;
+    background-color: rgb(4, 137, 62);
+    color: white;
+}
+.Kembang{
+    color: rgb(4, 137, 62);
+    font-size: 70px;
+}
+.Flower{
+    display: flex;
+}
+.right{
+    margin: 200px;
+}
+.slova{
+    font-size: 20px;
+}
+.shop{
+    width: 50px;
+}
+.fast{
+    color: rgb(4, 137, 62);
+}
+.faster{
+    margin: 10px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.fas{
+    padding: 10px;
+    border: 1px solid black;
+}
+.aaa{
+    margin-left: 70px;
+}
+.photo{
+    text-align: center;
+}
+.cactusa{
+    display: flex;
+    justify-content: space-evenly;
+}
+.Kemban{
+    color: black;
+    font-size: 60px;
+}
+.end{
+    display: flex;
+    margin: 100px;
+    justify-content: space-evenly;
+    border-top: 1px solid rgb(59, 106, 59);
+}
+.green{
+    color: rgb(4, 137, 62);
+    font-size: 40px;
+}
